@@ -1,0 +1,22 @@
+{
+  "name": "content-marketing-skills",
+  "version": "1.0.0",
+  "description": "Marketers who want a content plan tied to the business, a calendar the team can keep and an honest read on what content earns. 16 skills.",
+  "author": {
+    "name": "Muhammad Asim Saleem",
+    "url": "https://www.asimsaleem.dev"
+  },
+  "homepage": "https://asimcreative.github.io/content-marketing-skills/",
+  "repository": "https://github.com/asimcreative/content-marketing-skills",
+  "license": "MIT",
+  "keywords": [
+    "agent-skills",
+    "ai-agents",
+    "claude-code",
+    "codex",
+    "skills",
+    "content-marketing",
+    "content-strategy",
+    "editorial-calendar"
+  ]
+}

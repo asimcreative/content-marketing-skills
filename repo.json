@@ -1,0 +1,27 @@
+{
+  "name": "content-marketing-skills",
+  "title": "Content Marketing Skills",
+  "headline": "marketers who want a content plan tied to the business, a calendar the team can keep and an honest read on what content earns",
+  "description": "Agent skills for content strategy, clusters, calendars and measurement",
+  "intro": "Content Marketing Skills is a free, open-source collection of 16 agent skills for planning, producing, spreading and measuring content: strategy documents, audience research, topic clusters, briefs, editorial calendars, repurposing, distribution, refreshes and reports on what content earns. Each skill is a SKILL.md file that teaches an agent the questions to ask, the order of work, the traps and the checks for one content marketing job. They use the open Agent Skills format, so they work in Claude Code, Codex, Cursor and other agents.",
+  "audience": "For in-house marketers, founders who do their own marketing, small content teams, freelancers and agencies who want content that serves a business goal instead of filling a posting schedule. You get skills that pick themes from real audience questions, structure them into clusters, brief writers so drafts land, plan output from real capacity, get more from each piece through repurposing and distribution, keep old pages accurate, and report results with honest limits on attribution. The agent drafts and plans; it never publishes, sends, deletes or spends without your OK.",
+  "accent": "#3d2a5c",
+  "category": "productivity",
+  "topics": ["agent-skills", "ai-agents", "claude-code", "codex", "skills", "content-marketing", "content-strategy", "editorial-calendar", "topic-clusters", "content-brief", "content-audit", "content-repurposing", "content-distribution", "marketing-analytics", "seo-content", "blogging", "case-studies", "style-guide"],
+  "tryFirst": [
+    { "problem": "We publish every week but nothing happens. What should we be writing about?", "skill": "content-strategy-document" },
+    { "problem": "Our blog has hundreds of old posts. Which ones should we keep, fix or remove?", "skill": "content-audit" },
+    { "problem": "I have a pile of topic ideas and no structure for them.", "skill": "topic-cluster-planning" },
+    { "problem": "Freelance drafts keep missing the point.", "skill": "content-brief-writer" },
+    { "problem": "I published a post. How do I get people to read it?", "skill": "content-distribution-plan" },
+    { "problem": "My manager wants to know if content is worth the money.", "skill": "content-cost-and-return" }
+  ],
+  "faq": [
+    { "q": "What is a topic cluster?", "a": "A topic cluster is a group of pages on one subject: a pillar page that gives the overview and the main decisions, and supporting pages that each answer one specific question in full. They link to each other so readers can go deeper and search engines can see the site covers the subject well." },
+    { "q": "How often should a business publish content?", "a": "As often as the team can sustain with good quality, worked out from real hours per piece rather than a target copied from elsewhere. A steady, smaller output that includes time for updating old pages usually does more than bursts followed by silence." },
+    { "q": "How do you measure content marketing ROI?", "a": "Add up the full cost, including staff time, freelancers, tools and promotion, then estimate value from the actions content leads to, your own conversion rates and your margin per customer. Because credit for a sale is uncertain, show a low, middle and high case instead of one number." },
+    { "q": "Should I delete old blog posts?", "a": "Only after checking traffic over a full year, links from other sites, conversions and whether sales or support use the page. Many old posts are better updated or merged into a stronger page with a redirect, and removals should be done in small, reviewed batches with a backup." },
+    { "q": "What should a content brief include?", "a": "The reader and their situation, the one question the piece answers, what the reader can do afterwards, the angle, required points and proof, sources and experts, links, the call to action and who reviews it. Length should come from what the question needs, not from a word count copied from competitors." },
+    { "q": "What is content repurposing?", "a": "Repurposing turns one strong source piece, such as a guide, webinar or report, into other formats adapted to each channel, like a newsletter issue, short clips or a checklist. It works when each version is rewritten for its readers and the rights to quotes, images and guest material are checked first." }
+  ]
+}
