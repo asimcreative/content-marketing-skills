@@ -1,6 +1,6 @@
 {
   "name": "content-marketing-skills",
-  "description": "Marketers who want a content plan tied to the business, a calendar the team can keep and an honest read on what content earns. 16 skills.",
+  "description": "Content marketing: a content strategy, topic clusters, content briefs, an editorial calendar the team can keep and an honest read on content ROI. 16 skills.",
   "owner": {
     "name": "Muhammad Asim Saleem",
     "url": "https://www.asimsaleem.dev"
@@ -9,7 +9,7 @@
     {
       "name": "content-marketing-skills",
       "source": "./",
-      "description": "Marketers who want a content plan tied to the business, a calendar the team can keep and an honest read on what content earns. 16 skills.",
+      "description": "Content marketing: a content strategy, topic clusters, content briefs, an editorial calendar the team can keep and an honest read on content ROI. 16 skills.",
       "category": "productivity"
     }
   ]

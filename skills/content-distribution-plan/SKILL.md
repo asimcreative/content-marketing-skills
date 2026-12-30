@@ -1,10 +1,10 @@
 ---
 name: content-distribution-plan
-description: "Plans how a published piece reaches readers: owned channels such as email and the site, earned channels such as communities, partners and people quoted in the piece, and optional paid promotion, with a day by day timeline, tagged links, community rules and consent respected. Use when someone says \"how do I promote my blog post\", \"content distribution plan\", \"nobody reads our articles\", \"where should I share this\", \"content promotion checklist\", or has published something and is unsure what to do next."
+description: "Plans how a published piece reaches readers: owned channels such as email and the site, earned channels such as communities, partners and people quoted in the piece, and optional paid promotion, with a day by day timeline, tagged links, community rules and consent respected. Use when someone says \"how do I promote my blog post\", \"content distribution plan\", \"nobody reads our articles\", \"where should I share this\", \"content promotion checklist\", \"UTM links for a newsletter\", or has published something and is unsure what to do next."
 license: MIT
 ---
 
-# Content Distribution Plan
+# Content Distribution Plan: How to Promote a Blog Post
 
 Publishing is the middle of the job, not the end. Many pieces fail because nobody who needed them found out they exist. A distribution plan decides, before publishing day, which channels the piece goes to, in what shape, in what order, and how results will be traced. This skill writes that plan. The agent drafts posts and messages; the user approves and sends each one.
 
@@ -41,7 +41,7 @@ Do not paste the title and link everywhere. For each channel, write a version th
 
 ## Tag links so results are traceable
 
-Add tracking parameters to links shared outside the site so analytics can show which channel sent each visit. Use a consistent naming rule, written down, in lowercase:
+Add tracking parameters to links shared outside the site so analytics can show which channel sent each visit. Use a consistent naming rule, written down, in lowercase. Many analytics tools treat the values as case-sensitive, so "Newsletter" and "newsletter" show up as two different sources and split the numbers.
 
 ```text
 https://example.com/late-payment-reminder-email

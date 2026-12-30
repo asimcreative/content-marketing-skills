@@ -1,10 +1,10 @@
 ---
 name: content-production-workflow
-description: "Designs the path a piece takes from idea to published: stages, one owner per stage, separate checks for facts, claims and style, review time limits, version handling and a pre-publish checklist, so content ships on time without risky errors. Use when someone says \"our content gets stuck in review\", \"content approval process\", \"editorial workflow\", \"who should review blog posts\", \"too many people edit our drafts\", or is setting up a content team or working with freelancers."
+description: "Designs the path a piece takes from idea to published: stages, one owner per stage, separate checks for facts, claims and style, review time limits, version handling and a pre-publish checklist, so content ships on time without risky errors. Use when someone says \"our content gets stuck in review\", \"content approval process\", \"editorial workflow\", \"who should review blog posts\", \"too many people edit our drafts\", \"content review checklist\", \"pre-publish checklist\", or is setting up a content team or working with freelancers."
 license: MIT
 ---
 
-# Content Production Workflow
+# Content Approval Process and Editorial Workflow
 
 Most content delays are not writing problems. They are waiting problems: a draft sits with a reviewer, three people give conflicting edits, legal sees it the day before launch. A clear workflow names each stage, who owns it, what "done" means, and how long it may take. This skill designs that workflow for the team the user really has.
 

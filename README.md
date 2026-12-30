@@ -1,6 +1,6 @@
-# Content Marketing Skills: 16 agent skills for marketers who want a content plan tied to the business, a calendar the team can keep and an honest read on what content earns
+# Content Marketing Skills: 16 agent skills for content marketing: a content strategy, topic clusters, content briefs, an editorial calendar the team can keep and an honest read on content ROI
 
-**Content Marketing Skills is a free, open-source collection of 16 agent skills for planning, producing, spreading and measuring content: strategy documents, audience research, topic clusters, briefs, editorial calendars, repurposing, distribution, refreshes and reports on what content earns. Each skill is a SKILL.md file that teaches an agent the questions to ask, the order of work, the traps and the checks for one content marketing job. They use the open Agent Skills format, so they work in Claude Code, Codex, Cursor and other agents.**
+**Content Marketing Skills is a free, open-source collection of 16 agent skills for content marketing: a content strategy, audience research, topic clusters and pillar pages, content briefs, an editorial calendar, content audits, repurposing, distribution, refreshing old blog posts, reports and content marketing ROI. Each skill is a SKILL.md file that teaches an agent the questions to ask, the order of work, the traps and the checks for one content marketing job. They use the open Agent Skills format, so they work in Claude Code, Codex, Cursor and other agents.**
 
 [![CI](https://github.com/asimcreative/content-marketing-skills/actions/workflows/ci.yml/badge.svg)](https://github.com/asimcreative/content-marketing-skills/actions/workflows/ci.yml) [![Skills: 16](https://img.shields.io/badge/skills-16-0c6b4e.svg)](#all-16-skills) [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE) [![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
 
@@ -55,11 +55,11 @@ To install by hand, copy a folder from `skills/` into your agent's skills folder
 | Your problem | Skill |
 | --- | --- |
 | We publish every week but nothing happens. What should we be writing about? | [content-strategy-document](skills/content-strategy-document/SKILL.md) |
-| Our blog has hundreds of old posts. Which ones should we keep, fix or remove? | [content-audit](skills/content-audit/SKILL.md) |
-| I have a pile of topic ideas and no structure for them. | [topic-cluster-planning](skills/topic-cluster-planning/SKILL.md) |
-| Freelance drafts keep missing the point. | [content-brief-writer](skills/content-brief-writer/SKILL.md) |
-| I published a post. How do I get people to read it? | [content-distribution-plan](skills/content-distribution-plan/SKILL.md) |
-| My manager wants to know if content is worth the money. | [content-cost-and-return](skills/content-cost-and-return/SKILL.md) |
+| Our blog has hundreds of old posts. Which ones should we keep, fix or delete? | [content-audit](skills/content-audit/SKILL.md) |
+| I have a pile of blog topic ideas and no structure for them. | [topic-cluster-planning](skills/topic-cluster-planning/SKILL.md) |
+| Freelance writers keep sending drafts that miss the point. | [content-brief-writer](skills/content-brief-writer/SKILL.md) |
+| I published a blog post. How do I get people to read it? | [content-distribution-plan](skills/content-distribution-plan/SKILL.md) |
+| My manager wants to know if our content is worth the money. | [content-cost-and-return](skills/content-cost-and-return/SKILL.md) |
 
 ## Who it is for
 
@@ -87,13 +87,17 @@ You can also name a skill yourself: "Use the content-strategy-document skill."
 
 ## FAQ
 
+### What is a content marketing strategy?
+
+A content marketing strategy is a short set of choices: the one business goal content serves, the main reader, the few themes the business can speak on from real experience, the output the team can sustain and how success will be measured. A list of post ideas is not a strategy.
+
 ### What is a topic cluster?
 
 A topic cluster is a group of pages on one subject: a pillar page that gives the overview and the main decisions, and supporting pages that each answer one specific question in full. They link to each other so readers can go deeper and search engines can see the site covers the subject well.
 
-### How often should a business publish content?
+### How often should a business publish blog posts?
 
-As often as the team can sustain with good quality, worked out from real hours per piece rather than a target copied from elsewhere. A steady, smaller output that includes time for updating old pages usually does more than bursts followed by silence.
+There is no single right number. Publish as often as the team can sustain with good quality, worked out from real hours per piece, and keep time for updating old pages. A steady, smaller output usually does more than bursts followed by silence.
 
 ### How do you measure content marketing ROI?
 
@@ -101,15 +105,11 @@ Add up the full cost, including staff time, freelancers, tools and promotion, th
 
 ### Should I delete old blog posts?
 
-Only after checking traffic over a full year, links from other sites, conversions and whether sales or support use the page. Many old posts are better updated or merged into a stronger page with a redirect, and removals should be done in small, reviewed batches with a backup.
+Only after checking a full year of traffic, links from other sites, conversions and whether sales or support use the page. Many old posts are better updated, or merged into a stronger page with a permanent redirect, and removals should be done in small, reviewed batches with a backup.
 
 ### What should a content brief include?
 
 The reader and their situation, the one question the piece answers, what the reader can do afterwards, the angle, required points and proof, sources and experts, links, the call to action and who reviews it. Length should come from what the question needs, not from a word count copied from competitors.
-
-### What is content repurposing?
-
-Repurposing turns one strong source piece, such as a guide, webinar or report, into other formats adapted to each channel, like a newsletter issue, short clips or a checklist. It works when each version is rewritten for its readers and the rights to quotes, images and guest material are checked first.
 
 ### What are agent skills?
 

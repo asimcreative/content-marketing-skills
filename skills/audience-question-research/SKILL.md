@@ -1,10 +1,10 @@
 ---
 name: audience-question-research
-description: Collects the real questions a target audience asks, in their own words, from sales calls, support tickets, reviews, communities, search suggestions and short interviews, then groups them by buying stage and turns them into a ranked question bank for content. Use when someone asks "what should we write about", "find content ideas", "what questions do customers ask", "voice of customer research", "topic ideas from support tickets", or wants ideas grounded in evidence instead of brainstorming.
+description: Collects the real questions a target audience asks, in their own words, from sales calls, support tickets, reviews, communities, search suggestions and short interviews, then groups them by buying stage and turns them into a ranked question bank for content. Use when someone asks "what should we write about", "find content ideas", "what questions do customers ask", "voice of customer research", "customer research for content", "content ideas from forums", "topic ideas from support tickets", or wants ideas grounded in evidence instead of brainstorming.
 license: MIT
 ---
 
-# Audience Question Research
+# Audience Research: Find the Questions Customers Ask
 
 The best content ideas are questions real people already ask. Brainstorms produce what the team finds interesting; research produces what the reader needs. This skill builds a question bank: each question in the reader's own words, where it came from, what stage of buying it belongs to, and how often it comes up. That bank then feeds clusters, briefs and the calendar.
 

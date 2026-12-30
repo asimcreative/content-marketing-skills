@@ -1,10 +1,10 @@
 ---
 name: content-cost-and-return
-description: Works out what content really costs, including staff time, freelancers, tools and promotion, and what it plausibly earns, using the business's own conversion and customer value figures, shown as a range with every assumption visible. Use when someone asks "content marketing ROI", "is content worth the money", "cost per article", "what is a blog post worth", "justify content budget", or must decide whether to hire a writer or cut the content program.
+description: Works out what content really costs, including staff time, freelancers, tools and promotion, and what it plausibly earns, using the business's own conversion and customer value figures, shown as a range with every assumption visible. Use when someone asks "content marketing ROI", "is content worth the money", "cost per article", "what is a blog post worth", "justify content budget", "measure content marketing ROI", "content attribution", or must decide whether to hire a writer or cut the content program.
 license: MIT
 ---
 
-# Content Cost and Return
+# Content Marketing ROI and Cost per Article
 
 People ask "what is our content ROI?" expecting one number. The honest answer is a range built from assumptions the business can see and argue with. This skill adds up the full cost, estimates the value content contributes from the business's own figures, and presents both so the user can make a real decision: keep, grow, change or cut.
 
@@ -26,7 +26,7 @@ Ask for real figures, and mark any estimate as an estimate.
 - Conversion rates from that action to a customer, from the business's own data.
 - Average value of a customer: first order, or gross margin over a period the user chooses. Use margin, not revenue, if they have it.
 - How content gets credit: last-click, first-touch, self-reported, or a mix.
-- For support content: tickets avoided and the cost of handling a ticket.
+- For support content: tickets avoided and the cost of handling a ticket. "Avoided" is hard to prove; a fair proxy is help page visits that end without a ticket being opened in the same session or day, and it is still an estimate.
 
 ## Calculate the cost
 
@@ -34,8 +34,9 @@ Ask for real figures, and mark any estimate as an estimate.
 cost_per_piece = sum(hours_by_role x hourly_cost_by_role)
                + freelancer fees + promotion for that piece
                + share of tools
-monthly_cost   = new pieces x cost_per_piece + update hours x cost
-               + fixed tools not already shared
+monthly_cost   = new pieces x cost_per_piece
+               + update hours x hourly cost of whoever does them
+               + tools not already shared out per piece
 ```
 
 Teams often count only writing time and the freelancer invoice. Editing, review meetings and promotion can be a large part of the real cost. Ask the user to time one or two pieces honestly if they do not know.
@@ -67,7 +68,9 @@ high:   90 x 0.10 x 400 = 3,600
 cost:   2,000
 ```
 
-So in the first six months the guide roughly paid back or did not, depending on the credit model. Most of its value may still lie ahead if traffic holds. That is the honest summary. A single "ROI of 80%" figure would hide the uncertainty.
+As return on cost, (value - cost) / cost: low (1,600 - 2,000) / 2,000 = -20%, middle +30%, high +80%. So in the first six months the guide did not pay back, roughly paid back, or clearly paid back, depending on the credit model. Most of its value may still lie ahead if traffic holds. That is the honest summary. Quoting only the high case, "ROI of 80%", would hide the uncertainty.
+
+Two traps in this sum. First, the middle case must be a rule agreed before looking at the result, not a number picked because it looks good. Second, use the same customer value window on every piece: 400 is margin over the first year, so do not compare it with a figure built on lifetime value elsewhere in the report.
 
 ## Time matters
 

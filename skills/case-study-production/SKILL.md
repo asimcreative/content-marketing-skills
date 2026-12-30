@@ -1,10 +1,10 @@
 ---
 name: case-study-production
-description: "Produces a customer case study from start to finish: choosing the right customer, getting written permission, interviewing them, verifying every result with them, writing the story around their decision, and getting their sign-off before anything is published. Use when someone asks \"write a case study\", \"customer success story\", \"case study interview questions\", \"case study template\", \"turn a happy customer into content\", or needs proof for sales pages and decks."
+description: "Produces a customer case study from start to finish: choosing the right customer, getting written permission, interviewing them, verifying every result with them, writing the story around their decision, and getting their sign-off before anything is published. Use when someone asks \"write a case study\", \"customer success story\", \"case study interview questions\", \"case study template\", \"how to write a B2B case study\", \"ask a customer for a testimonial\", \"turn a happy customer into content\", or needs proof for sales pages and decks."
 license: MIT
 ---
 
-# Case Study Production
+# How to Write a Customer Case Study
 
 A case study is proof that someone like the reader had the same problem, chose this business, and got a result. It is only proof if it is true, specific and approved by the customer. Vague praise and unchecked numbers do more harm than no case study. This skill runs the process with the customer's consent at each step.
 
@@ -63,6 +63,7 @@ The customer is the hero; the product is the tool. Keep product features to the 
 - Every number comes from the customer and is approved by them, with the period it covers.
 - Say what else changed at the same time if it matters ("over the same period they also hired two staff").
 - Do not stretch one customer's result into a promise for everyone. Make clear results vary.
+- If the customer got anything for taking part (a discount, credit, a gift, a free upgrade), that is a material connection. Many markets require it to be disclosed next to the story; ask the user what was offered.
 - Testimonial and endorsement rules differ by country, and some fields (finance, health) have extra rules. Tell the user to check the rules where the case study will be shown, and to get claims reviewed if they are in a regulated field.
 
 ## Approval and publishing

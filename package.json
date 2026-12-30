@@ -2,7 +2,7 @@
   "name": "content-marketing-skills",
   "version": "1.0.0",
   "private": true,
-  "description": "Agent skills for content strategy, clusters, calendars and measurement",
+  "description": "Content marketing agent skills: strategy, briefs, calendars and ROI",
   "type": "module",
   "license": "MIT",
   "author": "Muhammad Asim Saleem (https://www.asimsaleem.dev)",

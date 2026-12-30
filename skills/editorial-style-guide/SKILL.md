@@ -1,10 +1,10 @@
 ---
 name: editorial-style-guide
-description: "Builds a short editorial style guide that writers actually use: voice described with do and don't examples, a terms list, formatting rules, numbers and dates, how to back claims and cite sources, inclusive wording, and who decides when the guide is silent. Use when someone asks \"create a style guide\", \"brand voice guidelines\", \"our writers all sound different\", \"tone of voice document\", \"editorial guidelines for freelancers\", or is onboarding new writers."
+description: "Builds a short editorial style guide that writers actually use: voice described with do and don't examples, a terms list, formatting rules, numbers and dates, how to back claims and cite sources, inclusive wording, and who decides when the guide is silent. Use when someone asks \"create a style guide\", \"brand voice guidelines\", \"our writers all sound different\", \"tone of voice document\", \"editorial guidelines for freelancers\", \"content style guide template\", \"writing style guide\", or is onboarding new writers."
 license: MIT
 ---
 
-# Editorial Style Guide
+# Editorial Style Guide and Brand Voice Guidelines
 
 A style guide exists to stop the same argument happening twice. It records decisions about voice, words and formatting so writers and editors do not have to remake them on every piece. Short guides get used; long ones get ignored. Aim for something a writer can read in ten minutes and check in seconds.
 

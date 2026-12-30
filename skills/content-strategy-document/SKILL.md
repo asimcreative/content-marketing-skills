@@ -1,10 +1,10 @@
 ---
 name: content-strategy-document
-description: Writes a short content strategy that ties content to one business goal, names the main audience and the problems they bring, picks a few themes the business can own, sets an output the team can really keep up, and says how success will be judged. Use when someone asks "write a content strategy", "what should we write about", "we publish but nothing happens", "content plan for my startup", or needs to explain to a manager why content deserves time and budget.
+description: Writes a short content strategy that ties content to one business goal, names the main audience and the problems they bring, picks a few themes the business can own, sets an output the team can really keep up, and says how success will be judged. Use when someone asks "write a content strategy", "what should we write about", "we publish but nothing happens", "content plan for my startup", "content strategy template", "content marketing plan", "B2B content strategy", or needs to explain to a manager why content deserves time and budget.
 license: MIT
 ---
 
-# Content Strategy Document
+# How to Write a Content Strategy (with Template)
 
 A content strategy is a set of choices, not a list of post ideas. It says who the content is for, what the business wants from it, what it will cover and what it will leave alone, and how the team will know it is working. This skill produces a document of one or two pages that a new writer could read in five minutes and then make good decisions without asking.
 
@@ -56,7 +56,7 @@ hours_per_piece           = research + drafting + review + design + publishing +
 pieces_per_month          = hours_available_per_month / hours_per_piece, rounded down
 ```
 
-Ask the user to estimate hours per piece from a recent piece, not from hope. Promotion is often left out and is often as large as writing. Leave about a fifth of capacity unplanned for updates, rush requests and sick days.
+Ask the user to estimate hours per piece from a recent piece, not from hope. Promotion is often left out, and on some teams it takes as long as writing. Leave about a fifth of capacity unplanned for updates, rush requests and sick days.
 
 A small steady output beats a burst. Two strong pieces a month for a year usually teaches the team more than twelve rushed pieces in one month and then nothing.
 

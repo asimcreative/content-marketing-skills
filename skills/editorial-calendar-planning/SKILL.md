@@ -1,10 +1,10 @@
 ---
 name: editorial-calendar-planning
-description: "Builds an editorial calendar that fits the team's real capacity: a cadence, a quarter of planned pieces mixed across themes and stages, dates that matter to the business, workflow statuses, owners and a buffer, plus a weekly review so the plan survives contact with real work. Use when someone asks \"make a content calendar\", \"editorial calendar template\", \"plan our posts for the quarter\", \"how often should we publish\", or keeps missing publishing dates."
+description: "Builds an editorial calendar that fits the team's real capacity: a cadence, a quarter of planned pieces mixed across themes and stages, dates that matter to the business, workflow statuses, owners and a buffer, plus a weekly review so the plan survives contact with real work. Use when someone asks \"make a content calendar\", \"editorial calendar template\", \"plan our posts for the quarter\", \"how often should we publish\", \"content calendar spreadsheet\", \"blog posting schedule\", or keeps missing publishing dates."
 license: MIT
 ---
 
-# Editorial Calendar Planning
+# Editorial Calendar and Content Calendar Planning
 
 An editorial calendar turns a strategy into dates and names. Its real job is to make trade-offs visible: what gets made, by whom, in what order, and what slips when something urgent arrives. A calendar that is always full and always late is worse than a short one that is kept. This skill builds one that fits the team.
 
@@ -26,8 +26,11 @@ monthly_hours        = say 40 (hypothetical)
 hours per guide      = say 12 (brief 1, research 3, draft 4, review 2, publish and promote 2)
 hours per update     = say 4
 reserve 20%          = 8 hours
-plan                 = 2 guides (24) + 2 updates (8) = 32 hours, inside 40 - 8
+plan                 = 2 guides (24) + 2 updates (8) = 32 hours
+check                = 32 <= 40 - 8 = 32, so the plan exactly fills the usable hours
 ```
+
+That plan has no slack beyond the reserve. If last quarter overran, drop to one guide plus three updates (12 + 12 = 24 hours) and let the spare hours absorb the overrun.
 
 Update work counts. A calendar that only schedules new pieces lets old content rot.
 
@@ -53,7 +56,7 @@ id | working title | theme | stage | format | primary question
 
 Statuses, in order: idea, approved, briefed, drafting, in review, ready, scheduled, published, promoted, measured. Each status has one owner. A piece in review for more than a few days needs a nudge, not more pieces added behind it.
 
-Plan dates backwards from the publish date: if review takes three working days and drafting a week, the brief is due two weeks before publishing, plus the buffer.
+Plan dates backwards from the publish date, in working days. Say final checks and publishing take 1 day, review 3 days and drafting 5 days. Then the draft is due 4 working days before publishing and the brief 9 working days before. Add a buffer of 2 or 3 days and the brief is due 11 or 12 working days ahead, a little over two working weeks. Write the actual dates on the row, and move them if a holiday falls inside the window.
 
 ## Run a short weekly review
 

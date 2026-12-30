@@ -1,10 +1,10 @@
 ---
 name: content-refresh-update
-description: Finds published pages that are losing readers or have gone out of date, works out why each one slipped, and updates it at the right depth (light fix, rework or merge) on the same URL, with honest dates, a change log and a before and after check. Use when someone says "our traffic is dropping on old posts", "update old blog posts", "content decay", "refresh outdated content", "historical optimisation", or has a list of stale pages from an audit.
+description: Finds published pages that are losing readers or have gone out of date, works out why each one slipped, and updates it at the right depth (light fix, rework or merge) on the same URL, with honest dates, a change log and a before and after check. Use when someone says "our traffic is dropping on old posts", "update old blog posts", "content decay", "refresh outdated content", "historical optimisation", "why did my blog traffic drop", or has a list of stale pages from an audit.
 license: MIT
 ---
 
-# Content Refresh and Update
+# Update Old Blog Posts and Fix Content Decay
 
 Old pages often carry links and history that a new page would take a long time to earn. Updating a page that already has those is often cheaper than writing a new one. But a refresh only helps if it fixes the real reason the page slipped. Changing the date and adding a paragraph rarely does. This skill finds pages worth refreshing, diagnoses each one and plans the right fix.
 
@@ -47,7 +47,7 @@ Check what is ranking now yourself, or ask the user to, and note the date and ma
 4. Re-check every fact, number and rule. Where a rule differs by country or changes over time, say so and link the official source.
 5. Update the title and description only if the page's promise changed or the old one undersold it.
 6. Add links to newer related pages, and add links to this page from newer pages.
-7. Show the date honestly. Change the "updated" date only for meaningful changes, and consider a short note saying what changed. Do not change a date to look fresh with no real update.
+7. Show the date honestly. Change the "updated" date only for meaningful changes, and consider a short note saying what changed. Do not change a date to look fresh with no real update. If the page has structured data with a modified date, keep it the same as the visible date; a mismatch looks careless to readers and to search engines.
 
 ## Record and measure
 
