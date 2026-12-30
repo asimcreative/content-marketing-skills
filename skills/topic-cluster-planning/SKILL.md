@@ -1,10 +1,10 @@
 ---
 name: topic-cluster-planning
-description: "Plans a topic cluster: one pillar page that covers a broad subject, a set of focused supporting pages that each answer one question, and the internal links between them, with search intent checked and existing pages mapped in so nothing competes with itself. Use when someone asks \"build a topic cluster\", \"pillar page strategy\", \"hub and spoke content\", \"how to organise blog topics\", \"keyword clustering\", or has a pile of article ideas and needs a structure."
+description: "Plans a topic cluster: one pillar page that covers a broad subject, a set of focused supporting pages that each answer one question, and the internal links between them, with search intent checked and existing pages mapped in so nothing competes with itself. Use when someone asks \"build a topic cluster\", \"pillar page strategy\", \"hub and spoke content\", \"how to organise blog topics\", \"keyword clustering\", \"internal linking strategy\", \"pillar page examples\", or has a pile of article ideas and needs a structure."
 license: MIT
 ---
 
-# Topic Cluster Planning
+# Topic Clusters and Pillar Pages: Plan the Structure
 
 A topic cluster groups pages around one subject so readers can go deeper and search engines can see that the site covers the subject well. The pillar gives the overview and the decisions; each supporting page answers one specific question fully; links tie them together. This skill turns a question bank or keyword list into a cluster map the team can write from.
 

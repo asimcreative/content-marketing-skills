@@ -1,12 +1,12 @@
 ---
 name: content-brief-writer
-description: "Writes a content brief that a writer can draft from without guessing: the reader and their situation, the one question the piece answers, the angle, what the reader should be able to do afterwards, required proof and sources, experts to talk to, structure notes, search notes, the call to action and what to avoid. Use when someone asks \"write a content brief\", \"brief for a freelance writer\", \"article brief template\", \"SEO content brief\", or keeps getting drafts that miss the point."
+description: "Writes a content brief that a writer can draft from without guessing: the reader and their situation, the one question the piece answers, the angle, what the reader should be able to do afterwards, required proof and sources, experts to talk to, structure notes, search notes, the call to action and what to avoid. Use when someone asks \"write a content brief\", \"brief for a freelance writer\", \"article brief template\", \"SEO content brief\", \"blog post outline\", \"what to include in a content brief\", or keeps getting drafts that miss the point."
 license: MIT
 ---
 
-# Content Brief Writer
+# How to Write a Content Brief (with Template)
 
-Most weak drafts are caused by weak briefs. A brief that says "1,500 words on invoicing tips, keyword: invoice tips" leaves the writer to guess the reader, the angle and the proof, and they will guess generic. This skill writes briefs that settle those decisions before anyone drafts. A good brief takes about an hour and saves several hours of rewrites.
+Most weak drafts are caused by weak briefs. A brief that says "1,500 words on invoicing tips, keyword: invoice tips" leaves the writer to guess the reader, the angle and the proof, and they will guess generic. This skill writes briefs that settle those decisions before anyone drafts. A good brief costs some time up front and usually saves more in rewrites; track your own hours on a few pieces if you need to prove it.
 
 ## What to gather from the user
 

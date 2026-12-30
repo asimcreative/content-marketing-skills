@@ -1,10 +1,10 @@
 ---
 name: content-repurposing-plan
-description: Turns one strong source piece, such as a guide, webinar, podcast episode, talk or report, into a planned set of adapted pieces for other channels, each rewritten for how that channel is read, with rights checked and a schedule. Use when someone asks "repurpose this blog post", "turn a webinar into content", "one piece of content into many", "content recycling", "make social posts from an article", or wants more reach from work already done.
+description: Turns one strong source piece, such as a guide, webinar, podcast episode, talk or report, into a planned set of adapted pieces for other channels, each rewritten for how that channel is read, with rights checked and a schedule. Use when someone asks "repurpose this blog post", "turn a webinar into content", "one piece of content into many", "content recycling", "make social posts from an article", "turn a podcast into a blog post", "content syndication", or wants more reach from work already done.
 license: MIT
 ---
 
-# Content Repurposing Plan
+# Content Repurposing: Turn One Piece into Many
 
 Repurposing gets more value from research and expertise the team has already paid for. It works when each new piece is adapted to its channel and reader, and fails when the same text is pasted everywhere. This skill picks the right source, breaks it into usable parts, maps the parts to formats, and schedules the result.
 
@@ -58,7 +58,7 @@ Check these before anything is reused. The agent asks the user to confirm each o
 ## Avoid the common failures
 
 - Posting the same words on every channel. Readers who follow you in two places notice, and each channel rewards a different shape.
-- Publishing the same article on several sites without a canonical tag or an agreement. This can split search signals and may breach a guest post agreement.
+- Publishing the same article on several sites without an agreement on how the copies are handled. Copies can compete with the original in search and may breach a guest post agreement. Agree in writing that the other site either adds a noindex tag to its copy or links back to the original with a canonical link, and check the search engine's current guidance on syndication, because a cross-site canonical is only a hint and the advice has changed over time.
 - Pulling a quote or clip out of context so it says something the speaker did not mean.
 - Making so many derivatives that the team has no time for new source pieces.
 

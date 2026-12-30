@@ -1,10 +1,10 @@
 ---
 name: competitor-content-gap-analysis
-description: Compares a business's content with the sources its audience already reads, finds the questions those sources answer badly or not at all, and ranks each gap by fit and by whether the business can genuinely do better, without copying anyone. Use when someone asks "content gap analysis", "what are competitors writing about", "find topics our competitors rank for", "why do competitors get more traffic", or wants to know where their content can stand out.
+description: Compares a business's content with the sources its audience already reads, finds the questions those sources answer badly or not at all, and ranks each gap by fit and by whether the business can genuinely do better, without copying anyone. Use when someone asks "content gap analysis", "what are competitors writing about", "content gap template", "keyword gap", "find topics our competitors rank for", "why do competitors get more traffic", or wants to know where their content can stand out.
 license: MIT
 ---
 
-# Competitor Content Gap Analysis
+# Content Gap Analysis Against Competitors
 
 A gap is not just a topic a competitor covers and you do not. A real gap is a question your reader has where the current answers are missing, thin, outdated or written without real experience, and where your business can give a clearly better answer. This skill finds those gaps and ranks them. It studies others' content to learn, and never copies their text, structure or images.
 

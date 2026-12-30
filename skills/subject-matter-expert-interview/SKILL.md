@@ -1,10 +1,10 @@
 ---
 name: subject-matter-expert-interview
-description: Prepares and runs a short interview with an in-house or outside expert, pulls out the stories, numbers and judgement calls that make content credible, and turns the notes into a draft the expert checks for accuracy. Use when someone says "interview our engineer for a blog post", "get expertise out of the founder", "SME interview questions", "our experts have no time to write", "expert quotes for an article", or needs first-hand experience in content.
+description: Prepares and runs a short interview with an in-house or outside expert, pulls out the stories, numbers and judgement calls that make content credible, and turns the notes into a draft the expert checks for accuracy. Use when someone says "interview our engineer for a blog post", "get expertise out of the founder", "SME interview questions", "our experts have no time to write", "expert quotes for an article", "interview questions for a blog post", or needs first-hand experience in content.
 license: MIT
 ---
 
-# Subject Matter Expert Interview
+# Subject Matter Expert (SME) Interviews for Content
 
 Experts rarely have time to write, and writers rarely have the experience the reader needs. A focused interview bridges the two. Thirty minutes of the right questions can give a writer the specific details, mistakes and decisions that no amount of desk research would find. This skill covers preparing, asking, capturing and turning the result into content the expert is happy to put their name to.
 

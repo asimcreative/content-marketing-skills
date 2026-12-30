@@ -1,10 +1,10 @@
 ---
 name: content-performance-report
-description: "Builds a monthly content report that people act on: metrics chosen for each goal, clear definitions and data sources, comparisons against the business's own past rather than invented benchmarks, page groups by theme, honest limits of attribution, and three decisions for next month. Use when someone asks \"content marketing report\", \"how do I measure content\", \"content KPIs\", \"is our blog working\", \"monthly content dashboard\", or must explain content results to a manager."
+description: "Builds a monthly content report that people act on: metrics chosen for each goal, clear definitions and data sources, comparisons against the business's own past rather than invented benchmarks, page groups by theme, honest limits of attribution, and three decisions for next month. Use when someone asks \"content marketing report\", \"how do I measure content\", \"content KPIs\", \"is our blog working\", \"monthly content dashboard\", \"content marketing metrics\", \"blog analytics report\", or must explain content results to a manager."
 license: MIT
 ---
 
-# Content Performance Report
+# Content Marketing Report and KPIs
 
 A content report exists to change what the team does next month. If it lists numbers without decisions, nobody reads it twice. This skill picks the few metrics that match the strategy's goal, defines them so they mean the same thing each month, compares them fairly, and ends with actions.
 
